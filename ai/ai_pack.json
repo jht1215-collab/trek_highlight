@@ -1,0 +1,27 @@
+{
+ "version": "1",
+ "date": "2026-12-11",
+ "files": [
+  {
+   "name": "clip_b32_visual_int8.onnx",
+   "size": 95887718,
+   "sha256": "82a2838c9a523ffcddf88b7f55e9d933ae56f1ba29a39fa611d152ce92b4787f"
+  },
+  {
+   "name": "face_detection_yunet_2023mar.onnx",
+   "size": 232589,
+   "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+  },
+  {
+   "name": "face_recognition_sface_2021dec.onnx",
+   "size": 38688787,
+   "sha256": "ae6a6ac44d2bdc87924e75fb23d8212430dd24f037f5e035c21deff99afc8b61"
+  },
+  {
+   "name": "onnxruntime-1.32.0-win64.zip",
+   "size": 15961965,
+   "sha256": "0a6c0691ad967d9437f1adbd763c197f7a67fde5e511e35022b8268c8c735cd8",
+   "extract": "ort"
+  }
+ ]
+}

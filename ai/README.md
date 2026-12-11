@@ -1,0 +1,12 @@
+# AI 장면 추천 파일
+
+트래킹 하이라이트 메이커가 [AI 받기]를 누를 때 내려받는 파일이에요. 모두 PC 안에서만 실행돼요.
+
+| 파일 | 내용 | 라이선스 |
+|---|---|---|
+| clip_b32_visual_int8.onnx | OpenAI CLIP ViT-B/32 이미지 인코더 (ONNX 변환 · int8 압축) | MIT (OpenAI) |
+| face_detection_yunet_2023mar.onnx | YuNet 얼굴 찾기 (OpenCV Zoo) | MIT |
+| face_recognition_sface_2021dec.onnx | SFace 얼굴 인식 (OpenCV Zoo) | Apache-2.0 |
+| onnxruntime-1.32.0-win64.zip | ONNX Runtime 1.32.0 (Microsoft) + Visual C++ 런타임 DLL 2개 | MIT · Microsoft 재배포 조건 |
+
+각 라이선스 전문은 프로그램의 [오픈소스 라이선스 · SBOM] 화면에서 볼 수 있어요.
