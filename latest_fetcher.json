@@ -1,0 +1,12 @@
+{
+ "version": "1.0.0",
+ "date": "2026-12-13",
+ "file": "TrekGoProFetcher_Setup_1.0.0.exe",
+ "size": 13952227,
+ "sha256": "5020cdc9029b2abcd255cf966ab0038f297ffc0a40e292460ffc8e3ada47070a",
+ "summary": "GoPro 받기 도우미 첫 버전",
+ "notes": [
+  "기간만 정해서 GoPro 클라우드 영상을 한 번에 받기",
+  "날짜별 폴더 정리 · 이어 받기 · 새 영상만 받기"
+ ]
+}
