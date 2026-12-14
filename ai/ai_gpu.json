@@ -1,0 +1,21 @@
+{
+ "version": "1",
+ "date": "2026-12-14",
+ "files": [
+  {
+   "name": "clip_b32_visual_fp16.onnx",
+   "size": 175728001,
+   "sha256": "1d6bdda7e78bb1e4deb4bb0987f7454551ed8eb20d740f71ac62b1cb79f02209",
+   "parts": [
+    "clip_b32_visual_fp16.onnx.p0",
+    "clip_b32_visual_fp16.onnx.p1"
+   ]
+  },
+  {
+   "name": "onnxruntime-dml-1.24.4-win64.zip",
+   "size": 24255291,
+   "sha256": "2f31769dbacd3340001fdc3fe7124d6ef81a8a0527550e3d70e708f2f305f0cb",
+   "extract": "ort"
+  }
+ ]
+}

@@ -10,3 +10,7 @@
 | onnxruntime-1.32.0-win64.zip | ONNX Runtime 1.32.0 (Microsoft) + Visual C++ 런타임 DLL 2개 | MIT · Microsoft 재배포 조건 |
 
 각 라이선스 전문은 프로그램의 [오픈소스 라이선스 · SBOM] 화면에서 볼 수 있어요.
+
+## 그래픽카드용 AI (ai_gpu.json)
+- `clip_b32_visual_fp16.onnx` (조각 `.p0`, `.p1` 을 이어 붙임): OpenAI CLIP ViT-B/32 이미지 부분, fp16 변환. MIT License.
+- `onnxruntime-dml-1.24.4-win64.zip`: ONNX Runtime + DirectML (Microsoft, MIT License). Windows 그래픽카드로 AI 를 돌릴 때만 받음.
