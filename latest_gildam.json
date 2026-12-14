@@ -1,25 +1,35 @@
 {
- "version": "2.0.0-beta.3",
+ "version": "2.0.0-beta.4",
  "date": "2026-12-14",
- "file": "Gildam_Setup_2.0.0-beta.3.exe",
- "size": 110308148,
- "sha256": "65eb2ec768362a9a4958de1a59613dc3c7b4987c5346e66617a17674eda44dec",
- "summary": "메뉴를 \"영상 만들기\"로 합치고 정보 화면 · 지도 여행 안내 · GPX 정리를 다듬었어요",
+ "file": "Gildam_Setup_2.0.0-beta.4.exe",
+ "size": 189002056,
+ "sha256": "09ba70d8ad3934e3cc75b2a8ea73abacf3af99957b1df39ed595a466458bfa7a",
+ "summary": "장면 직접 고르기 · 인물 등록 · 음악 늘리기 · 1.x 좋은 기능을 다시 넣었어요",
  "notes": [
-  "영상 만들기 하나로: 처음에 하이라이트 · 지도 여행 · 둘 다 고르기, 여행 상세에서 바로 시작",
-  "새 정보 화면: 업데이트 · 업데이트 내역 · 라이선스 · 구성 내역(SBOM 부품별 원문) · 기록 파일",
-  "지도 여행 영상 안내(GPX · 휴대폰 · 카메라 시계)와 GPX 정리 개선 · 팝업 즉시 열기"
+  "장면을 직접 고르고 길이·위치를 바꾸는 편집 창, 영상마다 들어간 장면 수 표시",
+  "인물 등록·AI 분석 끄기·남은 시간 표시, 배경 음악 늘리고 전체 분위기에서 자동 추천",
+  "튜토리얼 샘플 영상, 분석 완료 표시, 여행 합치기·나누기, 새 버전 알림"
  ],
  "parts": [
   {
-   "file": "Gildam_Setup_2.0.0-beta.3.exe.001",
+   "file": "Gildam_Setup_2.0.0-beta.4.exe.001",
    "size": 60000000,
-   "sha256": "be3641ff535cd45b7ee0553957f023315b866e2a0bcdd322ec98e743dd8a5168"
+   "sha256": "af8fb6eac6d3c7c823c60d1212840e297ce3e4677c03e31779db03229a95e488"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.3.exe.002",
-   "size": 50308148,
-   "sha256": "299d5510413032fc36538f9c5b9ec1d1d19cb43a5140b782a790465b15efecee"
+   "file": "Gildam_Setup_2.0.0-beta.4.exe.002",
+   "size": 60000000,
+   "sha256": "698952e40c7428bf9854aa6f07286b899579cd0525a9c2fafa681f97076b182e"
+  },
+  {
+   "file": "Gildam_Setup_2.0.0-beta.4.exe.003",
+   "size": 60000000,
+   "sha256": "9dd4a5516274fc948273738458644ee67f0d6d199efa31622233f43d32bba545"
+  },
+  {
+   "file": "Gildam_Setup_2.0.0-beta.4.exe.004",
+   "size": 9002056,
+   "sha256": "a75aa0b7876088a893a3bc022590d8bff9e212a190475a0c431a213d5d6637e1"
   }
  ]
 }
