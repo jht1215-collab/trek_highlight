@@ -1,25 +1,25 @@
 {
- "version": "2.0.0-beta.2",
+ "version": "2.0.0-beta.3",
  "date": "2026-12-14",
- "file": "Gildam_Setup_2.0.0-beta.2.exe",
- "size": 110303260,
- "sha256": "6dc77e9f895c7eb23a2bb89192bbe8d8b776af251a52bb092ca805967c834787",
- "summary": "1.x의 모든 기능을 길담 새 화면으로 옮겼어요",
+ "file": "Gildam_Setup_2.0.0-beta.3.exe",
+ "size": 110308148,
+ "sha256": "65eb2ec768362a9a4958de1a59613dc3c7b4987c5346e66617a17674eda44dec",
+ "summary": "메뉴를 \"영상 만들기\"로 합치고 정보 화면 · 지도 여행 안내 · GPX 정리를 다듬었어요",
  "notes": [
-  "하이라이트 6단계 전체: 장면 편집(실제 재생) · 배경음악 · 인트로 · 아웃트로 · 내보내기",
-  "지도 여행 영상 · 둘 다 만들기",
-  "모든 목록에 카드형 · 목록형 보기 전환"
+  "영상 만들기 하나로: 처음에 하이라이트 · 지도 여행 · 둘 다 고르기, 여행 상세에서 바로 시작",
+  "새 정보 화면: 업데이트 · 업데이트 내역 · 라이선스 · 구성 내역(SBOM 부품별 원문) · 기록 파일",
+  "지도 여행 영상 안내(GPX · 휴대폰 · 카메라 시계)와 GPX 정리 개선 · 팝업 즉시 열기"
  ],
  "parts": [
   {
-   "file": "Gildam_Setup_2.0.0-beta.2.exe.001",
+   "file": "Gildam_Setup_2.0.0-beta.3.exe.001",
    "size": 60000000,
-   "sha256": "964210d2004752b8149ab933be588a607ecab21d24c7bd6924b4f2332f6bef69"
+   "sha256": "be3641ff535cd45b7ee0553957f023315b866e2a0bcdd322ec98e743dd8a5168"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.2.exe.002",
-   "size": 50303260,
-   "sha256": "6dbb7659870479e87e5d6607a7aafb3e4bb69e5bd24c7fbbf78f4eef577ed515"
+   "file": "Gildam_Setup_2.0.0-beta.3.exe.002",
+   "size": 50308148,
+   "sha256": "299d5510413032fc36538f9c5b9ec1d1d19cb43a5140b782a790465b15efecee"
   }
  ]
 }
