@@ -1,0 +1,25 @@
+{
+ "version": "2.0.0-beta.2",
+ "date": "2026-12-14",
+ "file": "Gildam_Setup_2.0.0-beta.2.exe",
+ "size": 110303260,
+ "sha256": "6dc77e9f895c7eb23a2bb89192bbe8d8b776af251a52bb092ca805967c834787",
+ "summary": "1.x의 모든 기능을 길담 새 화면으로 옮겼어요",
+ "notes": [
+  "하이라이트 6단계 전체: 장면 편집(실제 재생) · 배경음악 · 인트로 · 아웃트로 · 내보내기",
+  "지도 여행 영상 · 둘 다 만들기",
+  "모든 목록에 카드형 · 목록형 보기 전환"
+ ],
+ "parts": [
+  {
+   "file": "Gildam_Setup_2.0.0-beta.2.exe.001",
+   "size": 60000000,
+   "sha256": "964210d2004752b8149ab933be588a607ecab21d24c7bd6924b4f2332f6bef69"
+  },
+  {
+   "file": "Gildam_Setup_2.0.0-beta.2.exe.002",
+   "size": 50303260,
+   "sha256": "6dbb7659870479e87e5d6607a7aafb3e4bb69e5bd24c7fbbf78f4eef577ed515"
+  }
+ ]
+}
