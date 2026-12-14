@@ -1,35 +1,35 @@
 {
- "version": "2.0.0-beta.4.1",
+ "version": "2.0.0-beta.4.2",
  "date": "2026-12-14",
- "file": "Gildam_Setup_2.0.0-beta.4.1.exe",
- "size": 189000381,
- "sha256": "954fb533fe1093c5092fa575906425d0c613c0c00dd9d7dc844516f1b83ae2c3",
- "summary": "업데이트한 뒤 예전 화면이 뜨던 문제와 장면 편집 화면 문제를 고치고, 사진 고르기를 시간순으로 보여 줘요",
+ "file": "Gildam_Setup_2.0.0-beta.4.2.exe",
+ "size": 188997153,
+ "sha256": "074d949c234bcd777b5d351dca1d5bb744c66d8b6fdbaec46b1b8134b355eba0",
+ "summary": "만들던 작업이 다른 메뉴를 다녀와도 그대로 남고, 곡 받기 진행이 계속 보여요",
  "notes": [
-  "업데이트한 뒤에도 예전 버전 화면이 뜨던 문제를 고쳤어요",
-  "창을 최대화하면 장면 편집의 재생 · 멈춤 줄이 잘리던 문제와 스크롤바 깜빡임을 고쳤어요",
-  "사진 고르기에 [찍은 시간순] [좋은 순] 정렬을 넣었어요"
+  "장면 편집 중 다른 곳을 눌렀다 와도 고친 장면 · 사진 · 길이가 그대로 남아요",
+  "[모든 곡 받기] 진행이 위쪽에 계속 보이고, 받는 동안 다음 단계로 넘어갈 수 있어요",
+  "지도 여행 영상에서 같은 자리 사진 · 영상은 지도로 나갔다 오지 않고 이어서 보여 줘요"
  ],
  "parts": [
   {
-   "file": "Gildam_Setup_2.0.0-beta.4.1.exe.001",
+   "file": "Gildam_Setup_2.0.0-beta.4.2.exe.001",
    "size": 60000000,
-   "sha256": "3e65e9f9c8257d91302ef14bf668deb6db8cb9b9dcdc6919ef2dcfc035b42c86"
+   "sha256": "075897bba5e5b7ee8a842684888e7354aad68d885cba606a1d0afac495f11bd7"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.4.1.exe.002",
+   "file": "Gildam_Setup_2.0.0-beta.4.2.exe.002",
    "size": 60000000,
-   "sha256": "5cea64258a518e2f4bf49ab50961641acdb5dc0c8c9243626cd7a6d0ca367f55"
+   "sha256": "3929c4dbf804548a41c3c60e01d1185a2232de58bd33eca2f0ae3f191f44bbe8"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.4.1.exe.003",
+   "file": "Gildam_Setup_2.0.0-beta.4.2.exe.003",
    "size": 60000000,
-   "sha256": "baa9934423299952b3b1955665d603e060ca363d560f7dc50b78d15337634fa2"
+   "sha256": "6c21f173959eff34321296fdb0a7f093983148b4e7bdf0cdc84e405a58bc6ed3"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.4.1.exe.004",
-   "size": 9000381,
-   "sha256": "c6cfee27c1691834e103daea4b659129f57de563251581dc2300518e60262843"
+   "file": "Gildam_Setup_2.0.0-beta.4.2.exe.004",
+   "size": 8997153,
+   "sha256": "9a857cc852a3ecf69b000f66482606702524bac17208e58183af030411d9cf62"
   }
  ]
 }
