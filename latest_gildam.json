@@ -1,36 +1,36 @@
 {
- "version": "2.0.0-beta.4.3",
+ "version": "2.0.0-beta.5",
  "date": "2026-12-15",
- "file": "Gildam_Setup_2.0.0-beta.4.3.exe",
- "size": 189002670,
- "sha256": "9f1191e1c2908c3257372b08568fb5f8e98876993a86660e1986303fba004d76",
- "summary": "지도 설정을 보기 좋게 정리하고, 만드는 동안 기록 전체를 볼 수 있어요",
+ "file": "Gildam_Setup_2.0.0-beta.5.exe",
+ "size": 189037195,
+ "sha256": "9d9c37d3a3c9a073a1c5013b11225c036cea360381980dfbd540d3251b444655",
+ "summary": "장면을 1초 단위로 고르고, 다른 곳의 폴더·파일로도 바로 만들 수 있어요",
  "notes": [
-  "만드는 중 · 분석 중 진행 카드에 [기록 보기]: 지금까지의 기록을 모두 펼쳐 볼 수 있어요",
-  "지도 설정에 '같은 자리 이어 보기' 켬/끔 스위치를 넣었어요",
-  "지도 설정을 세 묶음으로 나눠 줄을 맞췄어요",
-  "내 여행 화면 오른쪽이 잘리던 문제, 스위치 동그라미가 아래로 치우치던 문제를 고쳤어요"
+  "장면을 1초 단위로 고르고, 작업 폴더 밖의 폴더 · 파일로도 바로 만들 수 있어요",
+  "저장 파일 이름이 인트로 제목을 따라가요",
+  "지도 여행 영상: 시작 장면에서 첫 이동으로 끊김 없이 이어지고, 지금 위치 점이 사진 동그라미에 가려지지 않아요",
+  "3D 지도: 하늘에 떠 보이던 납작한 판을 없앴어요"
  ],
  "parts": [
   {
-   "file": "Gildam_Setup_2.0.0-beta.4.3.exe.001",
+   "file": "Gildam_Setup_2.0.0-beta.5.exe.001",
    "size": 60000000,
-   "sha256": "2368347a3d5525017236c1465bf9193e3260dcbc9baeaa294a68cca9ca47aff6"
+   "sha256": "b16bc3a99fb4357e791f17ed21d9b5e200db5d5b0876ad56c852918cb4489bc0"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.4.3.exe.002",
+   "file": "Gildam_Setup_2.0.0-beta.5.exe.002",
    "size": 60000000,
-   "sha256": "7bcbf20105790904a587f1b0028ee72fde5d47f33dcccc741d5e84e9a80873f7"
+   "sha256": "8444fcf183e1b97ba2b55c76e8261531569bfb0b5baf57c4a7b74c215619c46f"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.4.3.exe.003",
+   "file": "Gildam_Setup_2.0.0-beta.5.exe.003",
    "size": 60000000,
-   "sha256": "eee590fd6709c0836facb05ed6d138b78a1140e7b92732a237536846d57b708b"
+   "sha256": "3351733753d788ce389fd4e459a1811fa2929d6d443c4c4c491f0b82da3d9765"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.4.3.exe.004",
-   "size": 9002670,
-   "sha256": "2171565e04a0db05ae90ead86fba0a4e3d88b91ad3c8c62535e25f92d9a1fd7f"
+   "file": "Gildam_Setup_2.0.0-beta.5.exe.004",
+   "size": 9037195,
+   "sha256": "85f51d99690fffe2d835e808162237274a6c05b63a7f6cc3baa6b59f69bd663e"
   }
  ]
 }
