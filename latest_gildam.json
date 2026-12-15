@@ -1,36 +1,37 @@
 {
- "version": "2.0.0-beta.7",
- "date": "2026-12-15",
- "file": "Gildam_Setup_2.0.0-beta.7.exe",
- "size": 193421835,
- "sha256": "5c05813d4aeb8366f0c02fa2c0e6c91ece0d642c60e166b32cb3273e9f19a0f1",
- "summary": "설경 지도가 훨씬 선명하고 자연스러워졌어요",
- "notes": [
-  "설경 지도가 맑은 겨울 하늘과 낮은 햇빛으로 그려져 산의 굴곡이 또렷해요",
-  "눈을 하얗게 덮지 않고 바위 · 능선 · 등산로 · 숲 경계를 살려서 그려요",
-  "눈 경계가 자연스럽게 들쭉날쭉하고, 가파른 비탈은 바위가 드러나요",
-  "설경에서 숲이 얼룩덜룩하게 보이던 문제"
- ],
- "parts": [
-  {
-   "file": "Gildam_Setup_2.0.0-beta.7.exe.001",
-   "size": 60000000,
-   "sha256": "aa473c8b65218eec38eec08525fb6d619d90e232fcb02b85258eb92dd3bc490f"
-  },
-  {
-   "file": "Gildam_Setup_2.0.0-beta.7.exe.002",
-   "size": 60000000,
-   "sha256": "22109d1cfbb1610296efa55b3b64cba3f694c5d926a91a7439fdc4f7741a950a"
-  },
-  {
-   "file": "Gildam_Setup_2.0.0-beta.7.exe.003",
-   "size": 60000000,
-   "sha256": "d2765080f92dd2f6270c9153555fa20d9f36fe7dc090da5013750901bc704da2"
-  },
-  {
-   "file": "Gildam_Setup_2.0.0-beta.7.exe.004",
-   "size": 13421835,
-   "sha256": "92c74637e51389c2373edabb1343431f347d31b49ada6a3c6c0a6cb5c2101359"
-  }
- ]
+  "version": "2.0.0-beta.8",
+  "date": "2026-12-15",
+  "file": "Gildam_Setup_2.0.0-beta.8.exe",
+  "size": 197258886,
+  "sha256": "6d5e4f7d349ab6bc19edb0b92984ba5cc9a6d90dbc0e12e09e9126dc7d768b3a",
+  "summary": "장면마다 자막을 넣고, AI가 자막을 제안해 줘요",
+  "notes": [
+    "장면 자막: 3단계에서 장면마다 글을 쓰면 하이라이트 · 지도 여행 영상에 그대로 나와요",
+    "자막 꾸미기: 글꼴 8가지(+PC 글꼴) · 크기 · 색 · 테두리/그림자/상자 · 위치 · 나오는 때",
+    "AI 자막 제안: [AI로 자막 채우기]로 빈 장면을 채우고, 말투(담백 · 감성 · 유쾌)와 [다른 문장으로]를 골라요. PC 안에서만 만들어요",
+    "작업본 여러 개: 한 여행을 가족용 · 유튜브용처럼 따로 저장하고 골라 이어 해요",
+    "완성 화면에 음악 출처 글과 [출처 복사]"
+  ],
+  "parts": [
+    {
+      "file": "Gildam_Setup_2.0.0-beta.8.exe.001",
+      "size": 60000000,
+      "sha256": "706559aef0f298550577d26b627ed2e2807e465df09acef0ca5a8c99d7ea1021"
+    },
+    {
+      "file": "Gildam_Setup_2.0.0-beta.8.exe.002",
+      "size": 60000000,
+      "sha256": "687cf481fcb70847825a09bd987e47aa5db8a6b6c0a0ace2b4fc95f6ebd64012"
+    },
+    {
+      "file": "Gildam_Setup_2.0.0-beta.8.exe.003",
+      "size": 60000000,
+      "sha256": "0d6a81701d5ae0a0b6052e28a5f5df9427bf822c27bebcb1fcea98981eef6a6a"
+    },
+    {
+      "file": "Gildam_Setup_2.0.0-beta.8.exe.004",
+      "size": 17258886,
+      "sha256": "3ef2d1e917575ecf09193c9bcd609bfd21ef53002118e60ce2128abe4437a7e0"
+    }
+  ]
 }
