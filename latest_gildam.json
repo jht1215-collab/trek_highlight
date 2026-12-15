@@ -1,34 +1,38 @@
 {
- "version": "2.0.0-beta.5.1",
+ "version": "2.0.0-beta.6",
  "date": "2026-12-15",
- "file": "Gildam_Setup_2.0.0-beta.5.1.exe",
- "size": 189047894,
- "sha256": "8b90a2474ac9426c6e1204ee79fb0113a4fbfd6cd27c339fa73bf4d5c9d444ab",
- "summary": "산 지역 3D 지도에서 하늘이 초록 벽으로 덮이던 문제를 고쳤어요",
+ "file": "Gildam_Setup_2.0.0-beta.6.exe",
+ "size": 189322628,
+ "sha256": "b198c7869ba5948f4220ce30d9f23db5adbc76762f2848eba9711391eaf10b8d",
+ "summary": "편집하던 작업을 이어 하고, 지도 영상을 더 예쁘게 꾸밀 수 있어요",
  "notes": [
-  "3D 위성 · 3D 지형: 산 지역에서 하늘에 초록 벽과 줄무늬가 보이던 문제를 고쳤어요",
-  "사용법 화면의 버튼 줄을 맞췄어요"
+  "편집하던 작업이 저절로 저장돼요. 여행을 다시 열면 [지난번 작업 이어 하기]로 그대로 이어서 할 수 있어요",
+  "완성 영상마다 [이 설정으로 다시 만들기]가 생겼어요",
+  "내 여행에서 여행을 지울 수 있어요 (휴지통으로 가고, 완성 영상은 남길 수 있어요)",
+  "완성 영상을 한 폴더에 모을 수 있어요 (연도별 · 월별로 나누기)",
+  "직접 고르기 창이 빨리 열려요 (가운데 그림부터 먼저 보여요)",
+  "길이 막대가 장면이 많을 때 왼쪽이 잘리던 문제를 고쳤어요. 지도 이동 시간도 장면 사이에 보여요"
  ],
  "parts": [
   {
-   "file": "Gildam_Setup_2.0.0-beta.5.1.exe.001",
+   "file": "Gildam_Setup_2.0.0-beta.6.exe.001",
    "size": 60000000,
-   "sha256": "a755e2db3212851e2faf8f1aa9037598a076d644f552f8af03f61abaa54e1b3d"
+   "sha256": "00b0c61ba5b8a45eb95640c1f3056be140821999c3899fa488476e64cc437824"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.5.1.exe.002",
+   "file": "Gildam_Setup_2.0.0-beta.6.exe.002",
    "size": 60000000,
-   "sha256": "68e0d7210feff39f5dca118c160e34e6349faef05f6615e5dec445bb9f59abdf"
+   "sha256": "36f2c296714a48846b9ebf41c5a64b9be57eed35adc79492882c0f29dfbb9783"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.5.1.exe.003",
+   "file": "Gildam_Setup_2.0.0-beta.6.exe.003",
    "size": 60000000,
-   "sha256": "24632bb2f6aa3508a3ccfc14f0d0990ea713619214e003c3d2d23d1c52f00900"
+   "sha256": "e1ccb5a92380a884e0adc9c98ba2e45256596f3798efbb22bf74ce0d715a59e8"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.5.1.exe.004",
-   "size": 9047894,
-   "sha256": "b8083ae05c7e31a4511f5c27d6732494fce7163e978f829378fff1941ad65137"
+   "file": "Gildam_Setup_2.0.0-beta.6.exe.004",
+   "size": 9322628,
+   "sha256": "469c27180218d68b66ae369985aed756b0be17e5f4515c5f167b6c4bd2bb1270"
   }
  ]
 }
