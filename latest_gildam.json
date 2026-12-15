@@ -1,37 +1,36 @@
 {
-  "version": "2.0.0-beta.8",
+  "version": "2.0.0-beta.8.1",
   "date": "2026-12-15",
-  "file": "Gildam_Setup_2.0.0-beta.8.exe",
-  "size": 197258886,
-  "sha256": "6d5e4f7d349ab6bc19edb0b92984ba5cc9a6d90dbc0e12e09e9126dc7d768b3a",
-  "summary": "장면마다 자막을 넣고, AI가 자막을 제안해 줘요",
+  "file": "Gildam_Setup_2.0.0-beta.8.1.exe",
+  "size": 197255263,
+  "sha256": "978944d010c872c99ec280163194f337e7ae402a7fb2e6a0abea6efb6b5c79c0",
+  "summary": "AI 자막을 다시 채울 수 있고, 작업본이 더 안전하게 저장돼요",
   "notes": [
-    "장면 자막: 3단계에서 장면마다 글을 쓰면 하이라이트 · 지도 여행 영상에 그대로 나와요",
-    "자막 꾸미기: 글꼴 8가지(+PC 글꼴) · 크기 · 색 · 테두리/그림자/상자 · 위치 · 나오는 때",
-    "AI 자막 제안: [AI로 자막 채우기]로 빈 장면을 채우고, 말투(담백 · 감성 · 유쾌)와 [다른 문장으로]를 골라요. PC 안에서만 만들어요",
-    "작업본 여러 개: 한 여행을 가족용 · 유튜브용처럼 따로 저장하고 골라 이어 해요",
-    "완성 화면에 음악 출처 글과 [출처 복사]"
+    "[AI로 자막 채우기]를 다시 누르면 AI가 쓴 자막을 다른 문장이나 바꾼 말투로 새로 채워요 (직접 쓰거나 고친 자막은 그대로)",
+    "고친 작업본을 다시 분석하면 먼저 물어봐요. 새 작업본으로 분석해서 지금 편집을 남겨 둘 수 있어요",
+    "AI가 채운 자막을 직접 쓴 자막으로 여겨 다시 채우지 못하던 문제",
+    "처음 저장하는 순간에 창을 닫으면 작업본이 저장되지 않을 수 있던 문제"
   ],
   "parts": [
     {
-      "file": "Gildam_Setup_2.0.0-beta.8.exe.001",
+      "file": "Gildam_Setup_2.0.0-beta.8.1.exe.001",
       "size": 60000000,
-      "sha256": "706559aef0f298550577d26b627ed2e2807e465df09acef0ca5a8c99d7ea1021"
+      "sha256": "aecf1bb948d92a160c9d63fc70b4f51f64682888410f5fde25357cebdad9d6f1"
     },
     {
-      "file": "Gildam_Setup_2.0.0-beta.8.exe.002",
+      "file": "Gildam_Setup_2.0.0-beta.8.1.exe.002",
       "size": 60000000,
-      "sha256": "687cf481fcb70847825a09bd987e47aa5db8a6b6c0a0ace2b4fc95f6ebd64012"
+      "sha256": "019b71b9ae2f83d2089af64d65bb748e6a7e4dd2fa72a28cb2f91a35c8ec4566"
     },
     {
-      "file": "Gildam_Setup_2.0.0-beta.8.exe.003",
+      "file": "Gildam_Setup_2.0.0-beta.8.1.exe.003",
       "size": 60000000,
-      "sha256": "0d6a81701d5ae0a0b6052e28a5f5df9427bf822c27bebcb1fcea98981eef6a6a"
+      "sha256": "96d9645e86a7b82891a6fdcca1be7ab21c65256eace49278aebd0d6015496e61"
     },
     {
-      "file": "Gildam_Setup_2.0.0-beta.8.exe.004",
-      "size": 17258886,
-      "sha256": "3ef2d1e917575ecf09193c9bcd609bfd21ef53002118e60ce2128abe4437a7e0"
+      "file": "Gildam_Setup_2.0.0-beta.8.1.exe.004",
+      "size": 17255263,
+      "sha256": "ea43d35c585570ae86655e8a5072d088b80ddfa8b6f9bf76daa752e57dd6cb55"
     }
   ]
 }
