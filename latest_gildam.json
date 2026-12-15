@@ -1,36 +1,34 @@
 {
- "version": "2.0.0-beta.5",
+ "version": "2.0.0-beta.5.1",
  "date": "2026-12-15",
- "file": "Gildam_Setup_2.0.0-beta.5.exe",
- "size": 189037195,
- "sha256": "9d9c37d3a3c9a073a1c5013b11225c036cea360381980dfbd540d3251b444655",
- "summary": "장면을 1초 단위로 고르고, 다른 곳의 폴더·파일로도 바로 만들 수 있어요",
+ "file": "Gildam_Setup_2.0.0-beta.5.1.exe",
+ "size": 189047894,
+ "sha256": "8b90a2474ac9426c6e1204ee79fb0113a4fbfd6cd27c339fa73bf4d5c9d444ab",
+ "summary": "산 지역 3D 지도에서 하늘이 초록 벽으로 덮이던 문제를 고쳤어요",
  "notes": [
-  "장면을 1초 단위로 고르고, 작업 폴더 밖의 폴더 · 파일로도 바로 만들 수 있어요",
-  "저장 파일 이름이 인트로 제목을 따라가요",
-  "지도 여행 영상: 시작 장면에서 첫 이동으로 끊김 없이 이어지고, 지금 위치 점이 사진 동그라미에 가려지지 않아요",
-  "3D 지도: 하늘에 떠 보이던 납작한 판을 없앴어요"
+  "3D 위성 · 3D 지형: 산 지역에서 하늘에 초록 벽과 줄무늬가 보이던 문제를 고쳤어요",
+  "사용법 화면의 버튼 줄을 맞췄어요"
  ],
  "parts": [
   {
-   "file": "Gildam_Setup_2.0.0-beta.5.exe.001",
+   "file": "Gildam_Setup_2.0.0-beta.5.1.exe.001",
    "size": 60000000,
-   "sha256": "b16bc3a99fb4357e791f17ed21d9b5e200db5d5b0876ad56c852918cb4489bc0"
+   "sha256": "a755e2db3212851e2faf8f1aa9037598a076d644f552f8af03f61abaa54e1b3d"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.5.exe.002",
+   "file": "Gildam_Setup_2.0.0-beta.5.1.exe.002",
    "size": 60000000,
-   "sha256": "8444fcf183e1b97ba2b55c76e8261531569bfb0b5baf57c4a7b74c215619c46f"
+   "sha256": "68e0d7210feff39f5dca118c160e34e6349faef05f6615e5dec445bb9f59abdf"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.5.exe.003",
+   "file": "Gildam_Setup_2.0.0-beta.5.1.exe.003",
    "size": 60000000,
-   "sha256": "3351733753d788ce389fd4e459a1811fa2929d6d443c4c4c491f0b82da3d9765"
+   "sha256": "24632bb2f6aa3508a3ccfc14f0d0990ea713619214e003c3d2d23d1c52f00900"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.5.exe.004",
-   "size": 9037195,
-   "sha256": "85f51d99690fffe2d835e808162237274a6c05b63a7f6cc3baa6b59f69bd663e"
+   "file": "Gildam_Setup_2.0.0-beta.5.1.exe.004",
+   "size": 9047894,
+   "sha256": "b8083ae05c7e31a4511f5c27d6732494fce7163e978f829378fff1941ad65137"
   }
  ]
 }
