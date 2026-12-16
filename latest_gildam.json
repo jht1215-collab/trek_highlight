@@ -1,31 +1,31 @@
 {
- "version": "2.0.0-beta.11.4",
+ "version": "2.0.0-beta.11.4.1",
  "date": "2026-12-17",
- "file": "Gildam_Setup_2.0.0-beta.11.4.exe",
- "size": 210749989,
- "sha256": "1fe1932b0bbb7fb545deac41d2e2059a1ba15a6855a0d5213c914b29bbfe4368",
- "summary": "코스 플래너에서 코스를 전국 지도에서 보고 고를 수 있어요",
- "notes": "바뀐 것\n· 코스 고르기가 지도로 바뀌었어요: 전국 코스 2,096개를 길마다 다른 색으로 보여 주고, 확대 · 이동 · 마우스 올리기 · 눌러 고르기가 돼요\n· 오른쪽 카드에 지금 지도에 보이는 코스만 나와요 (모양 · 거리 · 시간 · 오르막 · 바닷가 · 만조 통제 · 걸은 코스 ✓)\n· [이전 코스] [다음 코스]로 같은 길의 앞뒤 코스로 바로 가요\n· 거리 · 바닷가만 · 걸은 코스 숨기기 칩과 검색으로 지도가 그 지역 · 코스로 이동해요",
+ "file": "Gildam_Setup_2.0.0-beta.11.4.1.exe",
+ "size": 210771068,
+ "sha256": "81972d3612f12b24d5d21d8997e831ba937447700511fb865cbb8e128d5088df",
+ "summary": "코스 고르기 지도가 두 번째로 열 때부터 비어 보이던 문제를 고쳤어요",
+ "notes": "고친 것\n· 코스 고르기 창을 다시 열면 지도가 비어 보이던 문제를 고쳤어요 (화면 배율 125% · 150%에서도 확인)",
  "parts": [
   {
-   "file": "Gildam_Setup_2.0.0-beta.11.4.exe.001",
+   "file": "Gildam_Setup_2.0.0-beta.11.4.1.exe.001",
    "size": 60000000,
-   "sha256": "d2d082a095b25fcb38c2b6f61b6862b714b0b93e469514ba2658826a181992b7"
+   "sha256": "3f61dfc8aad99b434595eed1e498244e5ef9bdf02b5bf60ddb11da83b07a512f"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.11.4.exe.002",
+   "file": "Gildam_Setup_2.0.0-beta.11.4.1.exe.002",
    "size": 60000000,
-   "sha256": "4b2347782d69bdb7e87514dc06ea92ad18a809dd6da0b84d93e8ffa1051e13b5"
+   "sha256": "d529ef35ef9806366b0154597c567dc47fcaa2ba9a5b039fcdc1e21794c39d54"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.11.4.exe.003",
+   "file": "Gildam_Setup_2.0.0-beta.11.4.1.exe.003",
    "size": 60000000,
-   "sha256": "acabdacf6f3c0930ce7c0c681bed5316f6eff120728b79241a74a9ff91ff1328"
+   "sha256": "530fc09bc1afb6418e7e6273e8738bb64ea1dfa63ff85ca69ec2ad2f4cf65e34"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.11.4.exe.004",
-   "size": 30749989,
-   "sha256": "fedd1064e2f1094201cc65c80c107ce16483845e1a6b5e4e90c9f36b90756727"
+   "file": "Gildam_Setup_2.0.0-beta.11.4.1.exe.004",
+   "size": 30771068,
+   "sha256": "409313217cc16ea432290cc0360aa699196de72bfdaacdbffe3e8d2295f181a1"
   }
  ]
 }
