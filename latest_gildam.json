@@ -1,31 +1,31 @@
 {
-  "version": "2.0.0-beta.11.3.1",
-  "date": "2026-12-17",
-  "file": "Gildam_Setup_2.0.0-beta.11.3.1.exe",
-  "size": 210760141,
-  "sha256": "260ff5f9caaedd25cf8e6896f98df520f986077b57e1e1c6ba48ca207780c75f",
-  "summary": "작업 표시줄에 길담 아이콘이 보이고, 코스 플래너 해 표시가 가려지지 않아요",
-  "notes": "바뀐 것\n· 작업 표시줄 · 창 아이콘이 파이썬 아이콘 대신 길담 아이콘으로 보여요\n\n고친 것\n· 코스 플래너 지도에서 해가 아래쪽에 있으면 '여기' 이름표를 위로 올려 해 표시와 겹치지 않아요",
-  "parts": [
-    {
-      "file": "Gildam_Setup_2.0.0-beta.11.3.1.exe.001",
-      "size": 60000000,
-      "sha256": "0e6c88f7440e0320df685b14e6cef6f9b28b4471ee7a9f161be6c3e5b8150b16"
-    },
-    {
-      "file": "Gildam_Setup_2.0.0-beta.11.3.1.exe.002",
-      "size": 60000000,
-      "sha256": "53b230dca456bc369e65fce7175700c6c8e86b5f93d1270a72cd63ff6602327e"
-    },
-    {
-      "file": "Gildam_Setup_2.0.0-beta.11.3.1.exe.003",
-      "size": 60000000,
-      "sha256": "7dce6704a53f43b9f9dc8a49e314f63ab9d38c596283d9932a7eb98e0228620a"
-    },
-    {
-      "file": "Gildam_Setup_2.0.0-beta.11.3.1.exe.004",
-      "size": 30760141,
-      "sha256": "d7adff70aa4fad410cd5159fe0d3de41d4f85615092770b12dd2670528cdf479"
-    }
-  ]
+ "version": "2.0.0-beta.11.4",
+ "date": "2026-12-17",
+ "file": "Gildam_Setup_2.0.0-beta.11.4.exe",
+ "size": 210749989,
+ "sha256": "1fe1932b0bbb7fb545deac41d2e2059a1ba15a6855a0d5213c914b29bbfe4368",
+ "summary": "코스 플래너에서 코스를 전국 지도에서 보고 고를 수 있어요",
+ "notes": "바뀐 것\n· 코스 고르기가 지도로 바뀌었어요: 전국 코스 2,096개를 길마다 다른 색으로 보여 주고, 확대 · 이동 · 마우스 올리기 · 눌러 고르기가 돼요\n· 오른쪽 카드에 지금 지도에 보이는 코스만 나와요 (모양 · 거리 · 시간 · 오르막 · 바닷가 · 만조 통제 · 걸은 코스 ✓)\n· [이전 코스] [다음 코스]로 같은 길의 앞뒤 코스로 바로 가요\n· 거리 · 바닷가만 · 걸은 코스 숨기기 칩과 검색으로 지도가 그 지역 · 코스로 이동해요",
+ "parts": [
+  {
+   "file": "Gildam_Setup_2.0.0-beta.11.4.exe.001",
+   "size": 60000000,
+   "sha256": "d2d082a095b25fcb38c2b6f61b6862b714b0b93e469514ba2658826a181992b7"
+  },
+  {
+   "file": "Gildam_Setup_2.0.0-beta.11.4.exe.002",
+   "size": 60000000,
+   "sha256": "4b2347782d69bdb7e87514dc06ea92ad18a809dd6da0b84d93e8ffa1051e13b5"
+  },
+  {
+   "file": "Gildam_Setup_2.0.0-beta.11.4.exe.003",
+   "size": 60000000,
+   "sha256": "acabdacf6f3c0930ce7c0c681bed5316f6eff120728b79241a74a9ff91ff1328"
+  },
+  {
+   "file": "Gildam_Setup_2.0.0-beta.11.4.exe.004",
+   "size": 30749989,
+   "sha256": "fedd1064e2f1094201cc65c80c107ce16483845e1a6b5e4e90c9f36b90756727"
+  }
+ ]
 }
