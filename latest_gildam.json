@@ -1,31 +1,31 @@
 {
- "version": "2.0.0-beta.11.2",
+ "version": "2.0.0-beta.11.3",
  "date": "2026-12-17",
- "file": "Gildam_Setup_2.0.0-beta.11.2.exe",
- "size": 210761456,
- "sha256": "ee4c48c51e79efdf81427f4aa215c91e097ddf9f4fb4a12588769936cfe132f3",
- "summary": "지도 장면 정보 띠와 수치 표시 '글씨만'의 글씨가 가볍고 깔끔해졌어요",
- "notes": "바뀐 것\n· 정보 띠 '카드 없이' 모양: 두꺼운 검은 테두리 대신 보일락 말락한 그림자로 바꾸고, 작은 이름 글씨(거리 · 고도 …)만 조금 더 진하게 해서 밝은 땅에서도 읽혀요\n· 수치 표시 '글씨만': 두꺼운 검은 테두리 대신 보일락 말락한 그림자로 바꾸고, 이름 글씨만 조금 더 진하게 했어요",
+ "file": "Gildam_Setup_2.0.0-beta.11.3.exe",
+ "size": 210749535,
+ "sha256": "fd33050dc79a2f7f4b4a9dec6c5375327c597244466149640cdccb853d3b1642",
+ "summary": "작은 지도 모양을 고르고, 영상 만들기 전에 안 본 탭을 알려 줘요",
+ "notes": "바뀐 것\n· 작은 지도 바탕 [지도 + 경로] / [경로만], 모양 [카드형] / [카드 없이]를 골라요 (카드 없이는 옅은 그림자만)\n· [영상 만들기]를 누를 때 아직 안 본 탭이 있으면 알려 줘요 · 안 본 탭에는 작은 점이 보여요\n· 수치 표시 미리보기의 작은 지도에 내 경로 자리의 실제 지도가 깔려요\n· 수치 표시 탭 아래 큰 미리보기를 작은 '내 장면으로 확인'으로 줄이고 [확대]로 크게 봐요",
  "parts": [
   {
-   "file": "Gildam_Setup_2.0.0-beta.11.2.exe.001",
+   "file": "Gildam_Setup_2.0.0-beta.11.3.exe.001",
    "size": 60000000,
-   "sha256": "f7a2a8c6873acd0190f387bb413665dffcf2918fa470f31e796f8ee91e2714aa"
+   "sha256": "99106f44dc23bc5713d02b0237079c909ae0281c055dcee66988f7481c5ae291"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.11.2.exe.002",
+   "file": "Gildam_Setup_2.0.0-beta.11.3.exe.002",
    "size": 60000000,
-   "sha256": "f775879cfc7b267138a39d19efbcb08a1deef709a9bff1194f526c7a3e0c2ac1"
+   "sha256": "426e1fd6db43975869844dbd3ef578a4860c03092dd8455d87b0cf7b3567b3f7"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.11.2.exe.003",
+   "file": "Gildam_Setup_2.0.0-beta.11.3.exe.003",
    "size": 60000000,
-   "sha256": "f938d7467cf5d5afb425e0e3076fcf875d4b21463b0c8d32b3fc311ee4c77470"
+   "sha256": "cc2244d9f88ac1ff29076c79886b353ebf885dba0b9ddf7afa1d16937a50d041"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.11.2.exe.004",
-   "size": 30761456,
-   "sha256": "95809edc860eb6b8bf766abfbcc9cb328af866d1c0d3b3d5922ca39c81b478d2"
+   "file": "Gildam_Setup_2.0.0-beta.11.3.exe.004",
+   "size": 30749535,
+   "sha256": "72c8a324f7fd2ec956d76a8de00f91c9cff122ec32e795f3a152aeb2c3220e3c"
   }
  ]
 }
