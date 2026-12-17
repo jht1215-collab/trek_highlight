@@ -1,31 +1,31 @@
 {
- "version": "2.0.0-beta.14.1",
+ "version": "2.0.0-beta.14.2",
  "date": "2026-12-17",
- "file": "Gildam_Setup_2.0.0-beta.14.1.exe",
- "size": 213810916,
- "sha256": "a4e3d986d593b493970c9931639db74ada91810e106c38f3868e2982c7ca630d",
- "summary": "코스 플래너에 '산으로 보기'(100대 명산 · 등산로)와 추천 출발의 '왜 이 시간?'이 생겼어요. 휴대폰 USB 가져오기도 들어왔어요",
- "notes": "바뀐 것\n· 코스 고르기 [산으로 보기]: 100대 명산을 지도 · 목록으로 보고 다녀온 산은 초록으로 표시해요. 산을 누르면 등산로 · 들머리 · 정상을 그리고, 왕복 또는 다른 길로 내려오기를 골라 바로 계획해요 (산림청 구간 시간)\n· 추천 출발 '왜 이 시간?': 추천이 내 계획보다 나은 점을 보여 주고, 누르면 비교 표가 작은 창으로 떠요\n· 가져오기 '휴대폰에서': 휴대폰을 USB로 꽂으면 여행 기간에 찍은 사진 · 영상만 골라 여행별로 가져와요. 이미 작업 폴더에 있는 파일은 건너뛰어요\n고친 것\n· 코스 플래너 홈의 [계획 열기]와 공유가 안 되던 문제",
+ "file": "Gildam_Setup_2.0.0-beta.14.2.exe",
+ "size": 213737526,
+ "sha256": "888e5fa08aecdae46720749436d32a372d7d2c70392323c22855b4cac842599b",
+ "summary": "산으로 보기 등산로 더 많이 · 같은 산 다른 이름도 찾기",
+ "notes": "산 탭에서 들머리가 더 많이 나와요 (산림청 시종점). '덕숭산(수덕산)'처럼 이름이 둘인 산도 찾아요.",
  "parts": [
   {
-   "file": "Gildam_Setup_2.0.0-beta.14.1.exe.001",
+   "file": "Gildam_Setup_2.0.0-beta.14.2.exe.001",
    "size": 60000000,
-   "sha256": "064cd9562577e09929ec1e5744c8f266bc24656c941f8837c112a81e550c7b6c"
+   "sha256": "6fdf1fbb89e07fda444c38b694dbff857a4dd1fb5e4fa092e6633670a247c665"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.14.1.exe.002",
+   "file": "Gildam_Setup_2.0.0-beta.14.2.exe.002",
    "size": 60000000,
-   "sha256": "731487f5efa98a1c39af13c5f534588192a2ce53d687841cb894fa26a6e99a6b"
+   "sha256": "cff8077279ab89f03e9e5fa11e70317f8096ce9a99ee66b21eb189e3d7e839fd"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.14.1.exe.003",
+   "file": "Gildam_Setup_2.0.0-beta.14.2.exe.003",
    "size": 60000000,
-   "sha256": "9607a8ccc94f3ada848c3ebe4eaa961b1e33180d5540fce81721e368fa9f5f3f"
+   "sha256": "a912ff677141cae5438db0e13d80ae094a184663839ee3c2b0a183a9bd0bd79d"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.14.1.exe.004",
-   "size": 33810916,
-   "sha256": "1e73cab9c5b14a9bf17675ea2ff48c4a611b5ce0a3932f2c3a74bbcbbb519ea7"
+   "file": "Gildam_Setup_2.0.0-beta.14.2.exe.004",
+   "size": 33737526,
+   "sha256": "69203d3cd7f9f954ca9cc1980d86598358cb14f035c0024dfd11d5c7b77c259b"
   }
  ]
 }
