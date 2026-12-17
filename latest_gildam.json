@@ -1,31 +1,31 @@
 {
- "version": "2.0.0-beta.11.5.1",
+ "version": "2.0.0-beta.11.5.2",
  "date": "2026-12-17",
- "file": "Gildam_Setup_2.0.0-beta.11.5.1.exe",
- "size": 210786309,
- "sha256": "3f5140f3da5f979332af481661b7c3f23cdd52549080e15c91ecd9e1f2f9f51c",
- "summary": "서해랑길 · 해파랑길 · 남파랑길 · DMZ 평화의 길 도전 진행률이 걸은 GPX로 자동으로 채워져요",
- "notes": "서해랑길 · 해파랑길 · 남파랑길 · DMZ 평화의 길 도전 진행률이 걸은 GPX로 자동으로 채워져요.",
+ "file": "Gildam_Setup_2.0.0-beta.11.5.2.exe",
+ "size": 210933833,
+ "sha256": "e9b3dc5adf01bec0119787fb0354d59fd92bdd4a30622cdb839336341b96f709",
+ "summary": "새 PC에서 생길 수 있는 인터넷 접속 오류(인증서 확인 실패)를 막았어요",
+ "notes": "새 PC에서 생길 수 있는 인터넷 접속 오류(인증서 확인 실패)를 막았어요.",
  "parts": [
   {
-   "file": "Gildam_Setup_2.0.0-beta.11.5.1.exe.001",
+   "file": "Gildam_Setup_2.0.0-beta.11.5.2.exe.001",
    "size": 60000000,
-   "sha256": "5e3919398d9ac61be74113abe9bc74a69ad44b6880490b4cf8df66c2ffd1e7c8"
+   "sha256": "07de58d2d2f4d7b37b51a366e01ae99e51de7b7fe5000c0f28dca2091624d414"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.11.5.1.exe.002",
+   "file": "Gildam_Setup_2.0.0-beta.11.5.2.exe.002",
    "size": 60000000,
-   "sha256": "3e0f365f548c8ddf1b581297c6166de3fe6c942e800d7651a2043929dd3b9c87"
+   "sha256": "db9426d406423e9dc47455764a11e6ff7aac8da45971aab465ce9c3deab1613a"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.11.5.1.exe.003",
+   "file": "Gildam_Setup_2.0.0-beta.11.5.2.exe.003",
    "size": 60000000,
-   "sha256": "aab719a7b92b41329284dd5140966aaaf8ce8fa988e77d68bd4c5a21f51160d4"
+   "sha256": "c937d1972a5d672a2e30c89d698c89e45ff99e185bf92f7358538e2d675b3ddf"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.11.5.1.exe.004",
-   "size": 30786309,
-   "sha256": "8e43645b3b2ab5f6f9186df49640aa40496915fccdd2898e1a4195d021e6bb10"
+   "file": "Gildam_Setup_2.0.0-beta.11.5.2.exe.004",
+   "size": 30933833,
+   "sha256": "d835809c26c194a4f799ee026b08b23411be1d273177b4fc50586604c14aa8ae"
   }
  ]
 }
