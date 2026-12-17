@@ -1,31 +1,31 @@
 {
- "version": "2.0.0-beta.11.4.1",
+ "version": "2.0.0-beta.11.5",
  "date": "2026-12-17",
- "file": "Gildam_Setup_2.0.0-beta.11.4.1.exe",
- "size": 210771068,
- "sha256": "81972d3612f12b24d5d21d8997e831ba937447700511fb865cbb8e128d5088df",
- "summary": "코스 고르기 지도가 두 번째로 열 때부터 비어 보이던 문제를 고쳤어요",
- "notes": "고친 것\n· 코스 고르기 창을 다시 열면 지도가 비어 보이던 문제를 고쳤어요 (화면 배율 125% · 150%에서도 확인)",
+ "file": "Gildam_Setup_2.0.0-beta.11.5.exe",
+ "size": 210806140,
+ "sha256": "10d20d67bea52b7ba5ba521bd5b85adad0d7855dc503fb869aef5b6c392a9cbe",
+ "summary": "코스 플래너에 첫 화면(대시보드)과 걷는 모습 미리 보기(시뮬레이션)가 생겼어요",
+ "notes": "코스 플래너에 첫 화면(대시보드)과 걷는 모습 미리 보기(시뮬레이션)가 생겼어요. 코스 고르기 목록도 길 → 코스 순서로 쉬워졌어요.",
  "parts": [
   {
-   "file": "Gildam_Setup_2.0.0-beta.11.4.1.exe.001",
+   "file": "Gildam_Setup_2.0.0-beta.11.5.exe.001",
    "size": 60000000,
-   "sha256": "3f61dfc8aad99b434595eed1e498244e5ef9bdf02b5bf60ddb11da83b07a512f"
+   "sha256": "5cc5c041fb2b92e0d20571f229140dfff0087ef8f4b11deb17c5ae45ef022164"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.11.4.1.exe.002",
+   "file": "Gildam_Setup_2.0.0-beta.11.5.exe.002",
    "size": 60000000,
-   "sha256": "d529ef35ef9806366b0154597c567dc47fcaa2ba9a5b039fcdc1e21794c39d54"
+   "sha256": "05d423011393b2a491ba75bd3f90be9557dad1efb8ae9981cd5ec9d7c67cd25a"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.11.4.1.exe.003",
+   "file": "Gildam_Setup_2.0.0-beta.11.5.exe.003",
    "size": 60000000,
-   "sha256": "530fc09bc1afb6418e7e6273e8738bb64ea1dfa63ff85ca69ec2ad2f4cf65e34"
+   "sha256": "b2c778a800d6e58bb9493a30ff1bb04284a467660b95c9580c2c5dde4b25b844"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.11.4.1.exe.004",
-   "size": 30771068,
-   "sha256": "409313217cc16ea432290cc0360aa699196de72bfdaacdbffe3e8d2295f181a1"
+   "file": "Gildam_Setup_2.0.0-beta.11.5.exe.004",
+   "size": 30806140,
+   "sha256": "07e7db4b01143271af5f1ac4d501656445759e76cfd1bbceda2fb5c75ded6772"
   }
  ]
 }
