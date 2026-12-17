@@ -1,31 +1,31 @@
 {
- "version": "2.0.0-beta.14.2",
+ "version": "2.0.0-beta.15",
  "date": "2026-12-17",
- "file": "Gildam_Setup_2.0.0-beta.14.2.exe",
- "size": 213737526,
- "sha256": "888e5fa08aecdae46720749436d32a372d7d2c70392323c22855b4cac842599b",
- "summary": "산으로 보기 등산로 더 많이 · 같은 산 다른 이름도 찾기",
- "notes": "산 탭에서 들머리가 더 많이 나와요 (산림청 시종점). '덕숭산(수덕산)'처럼 이름이 둘인 산도 찾아요.",
+ "file": "Gildam_Setup_2.0.0-beta.15.exe",
+ "size": 213842641,
+ "sha256": "a0020db7f308a0f8fbb7ec03d83c51cf9030445d2d666e615ecd9f15e31c1be6",
+ "summary": "경로 편집: 위성 · 지도 위에서 자르고 나누고 GPX를 합쳐요",
+ "notes": "• 경로 편집 창이 넓어졌어요: 위성 · 지도 위에서 경로를 보며 편집해요 (휠 확대 · 끌어 이동)\n• GPX 합치기: 기록을 끊었다 다시 켠 파일 여러 개를 한 코스로 합쳐요\n• 가운데 잘라내기 · 되돌리기 · 다시 (Ctrl+Z · Ctrl+Y)\n• 편집한 경로를 새 GPX 파일로 내보내요\n• 높이 · 빠르기 그래프와 편집 전 → 후 숫자 비교\n• 계획 공유 [복사] 뒤 카카오톡에 붙여넣으면 파일이 첨부되도록 고쳤어요",
  "parts": [
   {
-   "file": "Gildam_Setup_2.0.0-beta.14.2.exe.001",
+   "file": "Gildam_Setup_2.0.0-beta.15.exe.001",
    "size": 60000000,
-   "sha256": "6fdf1fbb89e07fda444c38b694dbff857a4dd1fb5e4fa092e6633670a247c665"
+   "sha256": "b95aefd3ac3e37a38df88b302da583ebd5992ca14d0e4400064497ac00a0912c"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.14.2.exe.002",
+   "file": "Gildam_Setup_2.0.0-beta.15.exe.002",
    "size": 60000000,
-   "sha256": "cff8077279ab89f03e9e5fa11e70317f8096ce9a99ee66b21eb189e3d7e839fd"
+   "sha256": "f64ee08291529223b97b1de65cccda3684c2b97054cc5884e417ca79376ab561"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.14.2.exe.003",
+   "file": "Gildam_Setup_2.0.0-beta.15.exe.003",
    "size": 60000000,
-   "sha256": "a912ff677141cae5438db0e13d80ae094a184663839ee3c2b0a183a9bd0bd79d"
+   "sha256": "f6b79c4af65bd6f2cb3f436ee725d31a41b0a1577ba3508e745985d2da966797"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.14.2.exe.004",
-   "size": 33737526,
-   "sha256": "69203d3cd7f9f954ca9cc1980d86598358cb14f035c0024dfd11d5c7b77c259b"
+   "file": "Gildam_Setup_2.0.0-beta.15.exe.004",
+   "size": 33842641,
+   "sha256": "f5772d7b76b72743ad329ae5ca54d9cde43e995c32afe8d64054eae75d46c80c"
   }
  ]
 }
