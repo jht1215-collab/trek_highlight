@@ -1,31 +1,31 @@
 {
- "version": "2.0.0-beta.11.5",
+ "version": "2.0.0-beta.11.5.1",
  "date": "2026-12-17",
- "file": "Gildam_Setup_2.0.0-beta.11.5.exe",
- "size": 210806140,
- "sha256": "10d20d67bea52b7ba5ba521bd5b85adad0d7855dc503fb869aef5b6c392a9cbe",
- "summary": "코스 플래너에 첫 화면(대시보드)과 걷는 모습 미리 보기(시뮬레이션)가 생겼어요",
- "notes": "코스 플래너에 첫 화면(대시보드)과 걷는 모습 미리 보기(시뮬레이션)가 생겼어요. 코스 고르기 목록도 길 → 코스 순서로 쉬워졌어요.",
+ "file": "Gildam_Setup_2.0.0-beta.11.5.1.exe",
+ "size": 210786309,
+ "sha256": "3f5140f3da5f979332af481661b7c3f23cdd52549080e15c91ecd9e1f2f9f51c",
+ "summary": "서해랑길 · 해파랑길 · 남파랑길 · DMZ 평화의 길 도전 진행률이 걸은 GPX로 자동으로 채워져요",
+ "notes": "서해랑길 · 해파랑길 · 남파랑길 · DMZ 평화의 길 도전 진행률이 걸은 GPX로 자동으로 채워져요.",
  "parts": [
   {
-   "file": "Gildam_Setup_2.0.0-beta.11.5.exe.001",
+   "file": "Gildam_Setup_2.0.0-beta.11.5.1.exe.001",
    "size": 60000000,
-   "sha256": "5cc5c041fb2b92e0d20571f229140dfff0087ef8f4b11deb17c5ae45ef022164"
+   "sha256": "5e3919398d9ac61be74113abe9bc74a69ad44b6880490b4cf8df66c2ffd1e7c8"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.11.5.exe.002",
+   "file": "Gildam_Setup_2.0.0-beta.11.5.1.exe.002",
    "size": 60000000,
-   "sha256": "05d423011393b2a491ba75bd3f90be9557dad1efb8ae9981cd5ec9d7c67cd25a"
+   "sha256": "3e0f365f548c8ddf1b581297c6166de3fe6c942e800d7651a2043929dd3b9c87"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.11.5.exe.003",
+   "file": "Gildam_Setup_2.0.0-beta.11.5.1.exe.003",
    "size": 60000000,
-   "sha256": "b2c778a800d6e58bb9493a30ff1bb04284a467660b95c9580c2c5dde4b25b844"
+   "sha256": "aab719a7b92b41329284dd5140966aaaf8ce8fa988e77d68bd4c5a21f51160d4"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.11.5.exe.004",
-   "size": 30806140,
-   "sha256": "07e7db4b01143271af5f1ac4d501656445759e76cfd1bbceda2fb5c75ded6772"
+   "file": "Gildam_Setup_2.0.0-beta.11.5.1.exe.004",
+   "size": 30786309,
+   "sha256": "8e43645b3b2ab5f6f9186df49640aa40496915fccdd2898e1a4195d021e6bb10"
   }
  ]
 }
