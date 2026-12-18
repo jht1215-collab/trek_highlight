@@ -1,31 +1,31 @@
 {
- "version": "2.0.0-beta.16.5.1",
+ "version": "2.0.0-beta.16.6",
  "date": "2026-12-18",
- "file": "Gildam_Setup_2.0.0-beta.16.5.1.exe",
- "size": 214227879,
- "sha256": "565c2005f494a870a6de3ed13b417323886b135d3ce689d7e1572517fc70153a",
- "summary": "지도 다시 받기 · 오대산 비로봉",
- "notes": "바탕 지도 조각을 못 받아도 저절로 다시 받아 채워요 · 계획 지도 위성 배경도 다시 물어요 · 흐린 대신 사진은 1시간 뒤 브이월드로 다시 · 오대산 정상 비로봉, 상원사 들머리",
+ "file": "Gildam_Setup_2.0.0-beta.16.6.exe",
+ "size": 214242276,
+ "sha256": "880994a20fd445914d1b1ea7be76b1a039f1e1e4db2d4e4294271f51feb26514",
+ "summary": "국토지리정보원 예비 지도 · 미리 받기 · 워터마크 손글씨",
+ "notes": "• 브이월드가 점검 · 장애일 때 국토지리정보원 항공사진 · 지도로 저절로 바꿔요\n• 코스 플래너: 지도 출처 고르기(자동 · 브이월드 · 국토지리정보원)\n• 코스를 고르면 지도를 미리 받아 두고 다음부터 바로 보여요\n• 지도 여행 영상: 위성 출처에 국토지리정보원 추가\n• 워터마크 · 끝 화면 글꼴을 나눔손글씨 펜으로",
  "parts": [
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.5.1.exe.001",
+   "file": "Gildam_Setup_2.0.0-beta.16.6.exe.001",
    "size": 60000000,
-   "sha256": "f92a92a921ed9a2ff9aba9b148afab08348a5d0fedaa84c0442b4c051a1fa327"
+   "sha256": "86c7cee7e1114989abb8f09233a3e9ef726038b4665f17518f941193df8dab3d"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.5.1.exe.002",
+   "file": "Gildam_Setup_2.0.0-beta.16.6.exe.002",
    "size": 60000000,
-   "sha256": "ee1ca21e50bfdaaef32a3bf52c2fa0ede884b945846de00ee284d808c592167a"
+   "sha256": "f3fadf18fc7f32829b48271ff227e62d870d113f18dfc707a970f6a86b2cbd93"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.5.1.exe.003",
+   "file": "Gildam_Setup_2.0.0-beta.16.6.exe.003",
    "size": 60000000,
-   "sha256": "d413aefe328feae477c3a0233a82f0d6ddedc7ee93b6b49ceea836393b18a9fd"
+   "sha256": "0609ee624e383235e1fb6e5536a411eb9e313f2fc00d0640832468ddf4260589"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.5.1.exe.004",
-   "size": 34227879,
-   "sha256": "5093d74bc5ba247c73085fd60c36e29f03cbd7ce4d04f0e1c4b4ffd51a2d3294"
+   "file": "Gildam_Setup_2.0.0-beta.16.6.exe.004",
+   "size": 34242276,
+   "sha256": "19bffabd55f3c79a9aad500e4b94ce4d8fb33f14ce4c92a073941675d17f5660"
   }
  ]
 }
