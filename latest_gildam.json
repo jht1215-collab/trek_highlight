@@ -1,31 +1,31 @@
 {
- "version": "2.0.0-beta.16",
+ "version": "2.0.0-beta.16.1",
  "date": "2026-12-18",
- "file": "Gildam_Setup_2.0.0-beta.16.exe",
- "size": 214117206,
- "sha256": "e016773fd68103c4f0e59ebe69e42141a1bc2da30a38ef46c425e2f7806d9361",
- "summary": "전국 산 1만4천여 곳 · 산 코스 높이 그래프",
- "notes": "베타 16: 코스 플래너 산 탭에 전국 산(OpenStreetMap 자료) 1만4천여 곳을 더했어요. 동네 산도 찾을 수 있어요. 산 코스에도 높이 그래프와 지금 높이가 나오고, 오르막을 넣은 걷는 시간이 계산돼요.",
+ "file": "Gildam_Setup_2.0.0-beta.16.1.exe",
+ "size": 214155446,
+ "sha256": "c03ae0554e053a9c4ec68c3d89007ced2bcfbe7d13e8d5488d79e0ba59338345",
+ "summary": "여러 곳 거쳐 돌기 · 지도 바탕 · 카드 배경 진하기 · 내 영상 정리",
+ "notes": "산 코스를 여러 봉우리·조망점을 거쳐 원점 회귀로 짤 수 있어요. 코스 고르기 지도에 위성·일반 지도 바탕이 깔려요. 수치 표시 카드 배경 진하기를 고를 수 있고, 글씨만은 카드에서 배경만 뺀 모양이 됐어요. 내 장면 확대 창에서 이전·다음으로 넘겨 봐요. 내 영상이 여행별 묶음으로 정리됐어요.",
  "parts": [
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.exe.001",
+   "file": "Gildam_Setup_2.0.0-beta.16.1.exe.001",
    "size": 60000000,
-   "sha256": "6047c33cf1cf7b7376543a706684acb4a3d7fded7ec47cb3c5a97521f905f334"
+   "sha256": "86a06cd9cec2bf78e5bf35c97344bcfb92ad436a621c63137703b33bbfc6e158"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.exe.002",
+   "file": "Gildam_Setup_2.0.0-beta.16.1.exe.002",
    "size": 60000000,
-   "sha256": "a0fbc8682b1a9ea5dd6ce54fb436bcc6bdd692009139353124d5e3877fd88665"
+   "sha256": "3b2fdb5f7084502217b2b10734fd0cca280a538e0be8f9e57d2a9957bfb9392b"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.exe.003",
+   "file": "Gildam_Setup_2.0.0-beta.16.1.exe.003",
    "size": 60000000,
-   "sha256": "254d66c21e34619efed3437f937e2f4733362c5ed9e67fdf5a24a3ab2f69c838"
+   "sha256": "481f2d3416478a4f530f0c04494fd7357e5fe9ca2b8261532875d8c48d800db4"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.exe.004",
-   "size": 34117206,
-   "sha256": "f3ac10e8031ade90b938adb1e9bb8b2ff2752c821f6c452036e594a1b7e909c1"
+   "file": "Gildam_Setup_2.0.0-beta.16.1.exe.004",
+   "size": 34155446,
+   "sha256": "4fd948e66d8b8482421e2c14b03d448e83c213d4a6bf414feebee2048389b77a"
   }
  ]
 }
