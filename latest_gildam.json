@@ -1,31 +1,31 @@
 {
- "version": "2.0.0-beta.16.2",
+ "version": "2.0.0-beta.16.3",
  "date": "2026-12-18",
- "file": "Gildam_Setup_2.0.0-beta.16.2.exe",
- "size": 214248661,
- "sha256": "5809153e60e7e9d1b4e51390730f46c56cfaaf208721df077bfe2b8f0c0f04ea",
- "summary": "새벽 출발 · 밝고 큰 글자 지도 · 총 거리 · 정상 휴식",
- "notes": "코스 플래너: 출발 시각을 00:00~23:50 어디든 골라요(새벽 출발 · 해 뜨기 전 안내). 지도는 더 밝게, 지도 글자 크게/보통(기본 크게), 두 단계 더 확대. 내 계획에 총 거리와 걸리는 시간. 산 코스는 정상에서 20분 쉬고, 점심은 [점심 넣기]를 켰을 때만 들어가요. 한라산 예약제 안내.",
+ "file": "Gildam_Setup_2.0.0-beta.16.3.exe",
+ "size": 214241718,
+ "sha256": "f7b39fa47ded4049359568aa2231172bbd16ad70362a3b1783c4e7305ca51a64",
+ "summary": "업데이트 진행 창 · 지도 글자 크기 · 위성 지명",
+ "notes": "업데이트하는 동안 '길담 업데이트' 진행 창이 보이고 끝나면 저절로 다시 켜져요. 설치 중 아이콘을 누르면 안내만 나와요. 코스 고르기 지도 글자 크기를 화면 배율과 상관없이 맞췄고(크게 약 2배), 위성 사진 위에 지명이 보여요. 바다 테마에서 걸리는 시간 글씨를 진하게 했어요.",
  "parts": [
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.2.exe.001",
+   "file": "Gildam_Setup_2.0.0-beta.16.3.exe.001",
    "size": 60000000,
-   "sha256": "a17881330731c19ed092959319fde89b35eaa0942439fab8ad75e42ca4d6ff50"
+   "sha256": "f82f2a4f56a057fc60af75466dc0a6fbe68fa6e70ec7cfe4cf9d00b5521b0200"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.2.exe.002",
+   "file": "Gildam_Setup_2.0.0-beta.16.3.exe.002",
    "size": 60000000,
-   "sha256": "93fcb7952736485616875996697082a23b4a9e06ed8b9f7aa2d8c2e6883171d0"
+   "sha256": "222045cd0dd503fa28b2cf5f3fb84a56348958b943711e88f00f004c92b07651"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.2.exe.003",
+   "file": "Gildam_Setup_2.0.0-beta.16.3.exe.003",
    "size": 60000000,
-   "sha256": "06345da9d54f446b51c5bc9dd9d2e756eae23416fd61982d2b3511f2f6570485"
+   "sha256": "d425c85f37e1b3618d6f4a701d4901abf370c7cad48c148799397960a08f33e4"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.2.exe.004",
-   "size": 34248661,
-   "sha256": "dc8e5717374713600bdf52527b804647521a0870c43acc9af692daf1d00245a0"
+   "file": "Gildam_Setup_2.0.0-beta.16.3.exe.004",
+   "size": 34241718,
+   "sha256": "8f65910e3cc826fea3435396105ca8b52c88f9e108954e24f9171c5f8b5655a2"
   }
  ]
 }
