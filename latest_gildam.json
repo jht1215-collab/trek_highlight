@@ -1,31 +1,31 @@
 {
- "version": "2.0.0-beta.16.3",
+ "version": "2.0.0-beta.16.4",
  "date": "2026-12-18",
- "file": "Gildam_Setup_2.0.0-beta.16.3.exe",
- "size": 214241718,
- "sha256": "f7b39fa47ded4049359568aa2231172bbd16ad70362a3b1783c4e7305ca51a64",
- "summary": "업데이트 진행 창 · 지도 글자 크기 · 위성 지명",
- "notes": "업데이트하는 동안 '길담 업데이트' 진행 창이 보이고 끝나면 저절로 다시 켜져요. 설치 중 아이콘을 누르면 안내만 나와요. 코스 고르기 지도 글자 크기를 화면 배율과 상관없이 맞췄고(크게 약 2배), 위성 사진 위에 지명이 보여요. 바다 테마에서 걸리는 시간 글씨를 진하게 했어요.",
+ "file": "Gildam_Setup_2.0.0-beta.16.4.exe",
+ "size": 214264151,
+ "sha256": "637bbcc5945babfa10294a0aa75ee54d5f4d9d71209be7f6ab006790ab468565",
+ "summary": "국립공원 공식 탐방로",
+ "notes": "국립공원 공식 탐방로: 산으로 보기에서 설악산 · 지리산 · 북한산 등 국립공원 19곳을 행정안전부 산행안전지도(국립공원 탐방로)의 공식 코스 · 공식 소요 시간 · 난이도로 보여 줘요. 초록 [국립공원 공식] 표시, 들머리 · 고도 그래프 · 이 길로 계획 · 여러 곳 거쳐 돌기가 모두 돼요. 경주 · 변산반도 · 한려해상 국립공원도 목록에 더했어요.",
  "parts": [
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.3.exe.001",
+   "file": "Gildam_Setup_2.0.0-beta.16.4.exe.001",
    "size": 60000000,
-   "sha256": "f82f2a4f56a057fc60af75466dc0a6fbe68fa6e70ec7cfe4cf9d00b5521b0200"
+   "sha256": "f35cc07512880546ac23b78acf8807203a4e2307bd7ffbd659bf99510b14bf80"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.3.exe.002",
+   "file": "Gildam_Setup_2.0.0-beta.16.4.exe.002",
    "size": 60000000,
-   "sha256": "222045cd0dd503fa28b2cf5f3fb84a56348958b943711e88f00f004c92b07651"
+   "sha256": "d2745af1e7318734947bd73a3a01c852cdf679ba066f5f06ba97e6e283eb173d"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.3.exe.003",
+   "file": "Gildam_Setup_2.0.0-beta.16.4.exe.003",
    "size": 60000000,
-   "sha256": "d425c85f37e1b3618d6f4a701d4901abf370c7cad48c148799397960a08f33e4"
+   "sha256": "fffb51e976e0cfd6af6c594c430fe14ed1b0c51c8f639fea994c9a76f7da3e0d"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.3.exe.004",
-   "size": 34241718,
-   "sha256": "8f65910e3cc826fea3435396105ca8b52c88f9e108954e24f9171c5f8b5655a2"
+   "file": "Gildam_Setup_2.0.0-beta.16.4.exe.004",
+   "size": 34264151,
+   "sha256": "1810eda0cbc6d4c0e78f9f9d337cff6e4f47fac6cc3f81a52ba263142522e61b"
   }
  ]
 }
