@@ -1,31 +1,31 @@
 {
- "version": "2.0.0-beta.16.5",
+ "version": "2.0.0-beta.16.5.1",
  "date": "2026-12-18",
- "file": "Gildam_Setup_2.0.0-beta.16.5.exe",
- "size": 214224580,
- "sha256": "bbd62d3a94a9c30aee2299dc3323798d06c0f5c122a836231ae86cc573fc2be8",
- "summary": "코스 이름표",
- "notes": "코스 이름표: 코스 고르기 지도를 확대하면 코스 선 위에 '서해랑길 74' 같은 이름표가 붙어요. 이름표를 누르면 그 코스를 골라요(두 번 누르면 플래너로).",
+ "file": "Gildam_Setup_2.0.0-beta.16.5.1.exe",
+ "size": 214227879,
+ "sha256": "565c2005f494a870a6de3ed13b417323886b135d3ce689d7e1572517fc70153a",
+ "summary": "지도 다시 받기 · 오대산 비로봉",
+ "notes": "바탕 지도 조각을 못 받아도 저절로 다시 받아 채워요 · 계획 지도 위성 배경도 다시 물어요 · 흐린 대신 사진은 1시간 뒤 브이월드로 다시 · 오대산 정상 비로봉, 상원사 들머리",
  "parts": [
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.5.exe.001",
+   "file": "Gildam_Setup_2.0.0-beta.16.5.1.exe.001",
    "size": 60000000,
-   "sha256": "3d51174b161d1a5c1f5cf07934b51c2193f340c85e9a493149d56c084df72c22"
+   "sha256": "f92a92a921ed9a2ff9aba9b148afab08348a5d0fedaa84c0442b4c051a1fa327"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.5.exe.002",
+   "file": "Gildam_Setup_2.0.0-beta.16.5.1.exe.002",
    "size": 60000000,
-   "sha256": "ad77ea062c21396187d99f08e0bc2ffa11e1cbbda99f057e397887a24e41b59f"
+   "sha256": "ee1ca21e50bfdaaef32a3bf52c2fa0ede884b945846de00ee284d808c592167a"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.5.exe.003",
+   "file": "Gildam_Setup_2.0.0-beta.16.5.1.exe.003",
    "size": 60000000,
-   "sha256": "9f04ccdfd8fbd4a48c445ea1ec68e84cda4376696612cffacbeee90f42c932a0"
+   "sha256": "d413aefe328feae477c3a0233a82f0d6ddedc7ee93b6b49ceea836393b18a9fd"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.5.exe.004",
-   "size": 34224580,
-   "sha256": "48197d37bc040079f5d3f68d96f66ea9e3f799690fc7f4ae1e5c59d044106c15"
+   "file": "Gildam_Setup_2.0.0-beta.16.5.1.exe.004",
+   "size": 34227879,
+   "sha256": "5093d74bc5ba247c73085fd60c36e29f03cbd7ce4d04f0e1c4b4ffd51a2d3294"
   }
  ]
 }
