@@ -1,31 +1,31 @@
 {
- "version": "2.0.0-beta.16.6",
+ "version": "2.0.0-beta.16.6.1",
  "date": "2026-12-18",
- "file": "Gildam_Setup_2.0.0-beta.16.6.exe",
- "size": 214242276,
- "sha256": "880994a20fd445914d1b1ea7be76b1a039f1e1e4db2d4e4294271f51feb26514",
- "summary": "국토지리정보원 예비 지도 · 미리 받기 · 워터마크 손글씨",
- "notes": "• 브이월드가 점검 · 장애일 때 국토지리정보원 항공사진 · 지도로 저절로 바꿔요\n• 코스 플래너: 지도 출처 고르기(자동 · 브이월드 · 국토지리정보원)\n• 코스를 고르면 지도를 미리 받아 두고 다음부터 바로 보여요\n• 지도 여행 영상: 위성 출처에 국토지리정보원 추가\n• 워터마크 · 끝 화면 글꼴을 나눔손글씨 펜으로",
+ "file": "Gildam_Setup_2.0.0-beta.16.6.1.exe",
+ "size": 214303607,
+ "sha256": "8b262c06e36b26cc469b45ab4057e1c19cf0b5049ca6987b9361273c03b3a11d",
+ "summary": "국토지리정보원 지도 받기 고침 · 확인 버튼 · 지도 이름표에 코스 이름과 날짜",
+ "notes": "• 국토지리정보원 지도를 못 받던 문제를 고쳤어요 (요청 방식 · Windows 인증서 확인)\n• 영상 만들기 6단계에 [국토지리정보원 확인] 버튼 — 지금 지도를 받아 보고 결과를 알려 줘요\n• 브이월드가 점검 · 장애면 기다리지 않고 국토지리정보원 지도로 바로 넘어가요\n• 내 기록 · 걸은 길 지도에 코스 이름과 걸은 날짜가 함께 보여요\n• 여행 카드에 '○월 ○일에 걸었어요'와 그날 걸은 코스가 나와요",
  "parts": [
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.6.exe.001",
+   "file": "Gildam_Setup_2.0.0-beta.16.6.1.exe.001",
    "size": 60000000,
-   "sha256": "86c7cee7e1114989abb8f09233a3e9ef726038b4665f17518f941193df8dab3d"
+   "sha256": "ea4a816a25dd26e387ae67eaa563565e823c2d3bc43c06acf81fa658f072ac13"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.6.exe.002",
+   "file": "Gildam_Setup_2.0.0-beta.16.6.1.exe.002",
    "size": 60000000,
-   "sha256": "f3fadf18fc7f32829b48271ff227e62d870d113f18dfc707a970f6a86b2cbd93"
+   "sha256": "38715557c0c25038e6e2ef569a730d56ae0f7303caa62c1c61ff833065e6434c"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.6.exe.003",
+   "file": "Gildam_Setup_2.0.0-beta.16.6.1.exe.003",
    "size": 60000000,
-   "sha256": "0609ee624e383235e1fb6e5536a411eb9e313f2fc00d0640832468ddf4260589"
+   "sha256": "214705ee9e92ce698b84e9e2b271cd72ea91c9d0055d84799fe48ffd8c393408"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.16.6.exe.004",
-   "size": 34242276,
-   "sha256": "19bffabd55f3c79a9aad500e4b94ce4d8fb33f14ce4c92a073941675d17f5660"
+   "file": "Gildam_Setup_2.0.0-beta.16.6.1.exe.004",
+   "size": 34303607,
+   "sha256": "dfe7d02ce303c0676d4098dfa790e758a10bcdae633666d6361a12a17519abcb"
   }
  ]
 }
