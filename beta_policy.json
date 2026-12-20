@@ -1,0 +1,33 @@
+{
+ "data": {
+  "kind": "gildam-beta-policy",
+  "v": 1,
+  "issue": 1,
+  "issued": 1797800704,
+  "min_version": "",
+  "beta_days": 14,
+  "lock_msg": "이 기능은 정식판에서 열릴 예정이에요. 정식판 소식은 jht1215@naver.com 으로 문의해 주세요.",
+  "features": {
+   "blog": {
+    "state": "lock"
+   },
+   "make.nowm": {
+    "state": "lock"
+   },
+   "make.res4k": {
+    "state": "lock"
+   },
+   "make.both": {
+    "state": "open",
+    "at": [
+     {
+      "date": "2026-12-23",
+      "state": "lock"
+     }
+    ]
+   }
+  },
+  "revoked": []
+ },
+ "sig": "r2JfSpWfnd03qOBceTVwTg66UaLOwFYLrrdydjiHpoB4dgetU50X+95yljYT4ddb5pv0Mf71x3Pqv007b6ORCg=="
+}
