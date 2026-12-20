@@ -23,6 +23,11 @@
    "sha256": "fcf51f1b230362b28690bb9d1809bf0431f29cad20534e3f589bd7285547f20d"
   },
   {
+   "name": "license_plate_detection_lpd_yunet_2023mar.onnx",
+   "size": 4146213,
+   "sha256": "6d4978a7b6d25514d5e24811b82bfb511d166bdd8ca3b03aa63c1623d4d039c7"
+  },
+  {
    "name": "onnxruntime-1.32.0-win64.zip",
    "size": 15961965,
    "sha256": "0a6c0691ad967d9437f1adbd763c197f7a67fde5e511e35022b8268c8c735cd8",
