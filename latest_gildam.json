@@ -8,22 +8,22 @@
  "notes": "길 도전 '내가 걷는 길'이 시안대로 바뀌었어요\n• '내가 걷는 길' 줄이 전국 길과 같은 모양이 됐어요 — 길묶음 표지 · 막대 하나 · %, 누르면 펼쳐져서 코스 칸 · 코스 도장 · [도장첩 크게 보기] · [N코스 계획하기]가 나와요\n• 코스가 하나뿐인 길도 그 코스 도장이 표지로 보여요\n• 100대 명산 진행 막대가 초록으로 바뀌었어요\n• 길 도전 정렬에 [산 길묶음] · [제주 오름]이 생겼어요. 산마다 정상 · 봉우리 도장을 얼마나 모았는지 보고, 누르면 도장첩이 열려요",
  "parts": [
   {
-   "name": "Gildam_Setup_2.0.0-beta.18.5.1.exe.001",
+   "file": "Gildam_Setup_2.0.0-beta.18.5.1.exe.001",
    "size": 60000000,
    "sha256": "42bf01157a781f1e9d7b560f8c76bbb3e98a9ca50e750c431b85d48677c63ef7"
   },
   {
-   "name": "Gildam_Setup_2.0.0-beta.18.5.1.exe.002",
+   "file": "Gildam_Setup_2.0.0-beta.18.5.1.exe.002",
    "size": 60000000,
    "sha256": "fd7fbd3a39f1c9bf7451bb4ccec0ad3f9d98e73caf05ef39bd7c04fb8e4afbc3"
   },
   {
-   "name": "Gildam_Setup_2.0.0-beta.18.5.1.exe.003",
+   "file": "Gildam_Setup_2.0.0-beta.18.5.1.exe.003",
    "size": 60000000,
    "sha256": "e8d7bd5c5492688a3a8044486e512fca34b9f0c65bb3e18c8c690d1ac0afd729"
   },
   {
-   "name": "Gildam_Setup_2.0.0-beta.18.5.1.exe.004",
+   "file": "Gildam_Setup_2.0.0-beta.18.5.1.exe.004",
    "size": 39077320,
    "sha256": "c67658937c8c263c6fe6976447df9e8f82bdc0d0129ae65833155bc6e91edaf1"
   }
