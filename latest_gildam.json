@@ -1,31 +1,31 @@
 {
- "version": "2.0.0-beta.18.5.1",
- "date": "2026-12-21",
- "file": "Gildam_Setup_2.0.0-beta.18.5.1.exe",
- "size": 219077320,
- "sha256": "9d4d27e12d96247afcbfebfc3f2a8ccc04e81c1e3cd46c4c638528f434ef10f4",
- "summary": "길 도전 '내가 걷는 길'이 시안대로 바뀌었어요",
- "notes": "길 도전 '내가 걷는 길'이 시안대로 바뀌었어요\n• '내가 걷는 길' 줄이 전국 길과 같은 모양이 됐어요 — 길묶음 표지 · 막대 하나 · %, 누르면 펼쳐져서 코스 칸 · 코스 도장 · [도장첩 크게 보기] · [N코스 계획하기]가 나와요\n• 코스가 하나뿐인 길도 그 코스 도장이 표지로 보여요\n• 100대 명산 진행 막대가 초록으로 바뀌었어요\n• 길 도전 정렬에 [산 길묶음] · [제주 오름]이 생겼어요. 산마다 정상 · 봉우리 도장을 얼마나 모았는지 보고, 누르면 도장첩이 열려요",
+ "version": "2.0.0-beta.18.5.2",
+ "date": "2026-12-22",
+ "file": "Gildam_Setup_2.0.0-beta.18.5.2.exe",
+ "size": 219038696,
+ "sha256": "30ae39be92c7ddb0ddbbd059c59ee3d95f7f14efe4d5e915231bc5a279e2a04a",
+ "summary": "PC 네트워크가 '공용'이어도 휴대폰에서 보내기가 돼요",
+ "notes": "PC 네트워크가 '공용'이어도 휴대폰에서 보내기가 돼요\n• 휴대폰 올리기 · 계획 보내기가 PC 네트워크가 '공용'일 때도 같은 공유기 안의 휴대폰과 연결돼요 — Windows 설정을 바꾸지 않아도 돼요\n• 예전 설치로 막혀 있으면 QR 창에 [한 번에 고치기]가 나와요 · 관리자 허락 한 번이면 끝나요\n• 휴대폰 'PC로 보내기'가 0%에서 멈추던 문제 (공용 네트워크에서 방화벽이 막음)",
  "parts": [
   {
-   "file": "Gildam_Setup_2.0.0-beta.18.5.1.exe.001",
+   "file": "Gildam_Setup_2.0.0-beta.18.5.2.exe.001",
    "size": 60000000,
-   "sha256": "42bf01157a781f1e9d7b560f8c76bbb3e98a9ca50e750c431b85d48677c63ef7"
+   "sha256": "7cc8c4d3b093aaed0cac8918fe14d82913c12d2cd700bff1ee675e6da81cd4c4"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.18.5.1.exe.002",
+   "file": "Gildam_Setup_2.0.0-beta.18.5.2.exe.002",
    "size": 60000000,
-   "sha256": "fd7fbd3a39f1c9bf7451bb4ccec0ad3f9d98e73caf05ef39bd7c04fb8e4afbc3"
+   "sha256": "758c498355f81f621c577fca71d783fe9fb947da507d0f79701ab77d4f6a856d"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.18.5.1.exe.003",
+   "file": "Gildam_Setup_2.0.0-beta.18.5.2.exe.003",
    "size": 60000000,
-   "sha256": "e8d7bd5c5492688a3a8044486e512fca34b9f0c65bb3e18c8c690d1ac0afd729"
+   "sha256": "d07ddd6a0d8e2f98f8f84da35a03684b39a58417877e7c1911257c8ce6643ec5"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.18.5.1.exe.004",
-   "size": 39077320,
-   "sha256": "c67658937c8c263c6fe6976447df9e8f82bdc0d0129ae65833155bc6e91edaf1"
+   "file": "Gildam_Setup_2.0.0-beta.18.5.2.exe.004",
+   "size": 39038696,
+   "sha256": "77f4c7696d0ecfbb4d050a4b881adb3f1a02ff341e8f969c98b5e2086f084fc8"
   }
  ]
 }
