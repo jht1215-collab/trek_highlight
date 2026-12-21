@@ -1,31 +1,31 @@
 {
- "version": "2.0.0-beta.18.4.22",
+ "version": "2.0.0-beta.18.4.23",
  "date": "2026-12-21",
- "file": "Gildam_Setup_2.0.0-beta.18.4.22.exe",
- "size": 217465788,
- "sha256": "7ea338955292ea98f9148c547aed06f59f21614080a473e611ebba7d706673f4",
- "summary": "작업 관리자에 'Python' 대신 '길담'으로 보이고, 내 여행 지도 · 걸은 코스 지도 뒤에 네이버 지도가 깔려요",
- "notes": "작업 관리자에 'Python' 대신 '길담'으로 보이고, 내 여행 지도 · 걸은 코스 지도 뒤에 네이버 지도가 깔려요\n• 내 여행 지도 · 걸은 코스 지도를 크게 보면 뒤에 네이버 지도가 깔려요(코스 플래너와 같은 배경 설정 · 못 불러오면 지금 모습)\n• 작업 관리자에 'Python' 대신 '길담'으로 보여요. 영상을 만들 때 돕는 일꾼은 '길담 영상 작업'으로 보여요(아이콘도 길담)\n• 휴대폰 올리기 방화벽 허용 규칙을 길담 프로그램 하나로 바꿨어요(예전 Python 규칙은 지워요)",
+ "file": "Gildam_Setup_2.0.0-beta.18.4.23.exe",
+ "size": 217388909,
+ "sha256": "638c0de28c09ee6a306f19f90d4e7b3ad920d291b68c92e1817ac5856cb49574",
+ "summary": "길담 로고가 새로 바뀌었고, 코스 플래너 경사도 꺾쇠가 늘 걷는 방향을 가리켜요",
+ "notes": "길담 로고가 새로 바뀌었고, 코스 플래너 경사도 꺾쇠가 늘 걷는 방향을 가리켜요\n• 길담 로고와 아이콘을 새로 바꿨어요(재생 단추 안을 지나는 길 · 바다 남색). 프로그램 · 설치 파일 · 영상 워터마크 · 소개 페이지 모두\n• 코스 플래너 지도의 경사도 꺾쇠가 오르막 · 내리막 모두 걷는 방향을 가리켜요(내리막이 거꾸로 보이던 것 고침)",
  "parts": [
   {
-   "file": "Gildam_Setup_2.0.0-beta.18.4.22.exe.001",
+   "file": "Gildam_Setup_2.0.0-beta.18.4.23.exe.001",
    "size": 60000000,
-   "sha256": "bf79c9ef33315acafec55795845c58d7dd19ba8cde5236ad5559f469a80b13de"
+   "sha256": "394c7ffde451dd4226803c3c2507a02b8896fecd432ebe3be54ed44ec57730d5"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.18.4.22.exe.002",
+   "file": "Gildam_Setup_2.0.0-beta.18.4.23.exe.002",
    "size": 60000000,
-   "sha256": "d3ded3c5f045a3905f1e0bdd9870dd3e9ffcbb8a3fca20590c08cc0f0b41fe7b"
+   "sha256": "abab0bbb31b55ade6d25ecde8a53d4fe04ed1e58a3d8cd9f65ac294a597503b0"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.18.4.22.exe.003",
+   "file": "Gildam_Setup_2.0.0-beta.18.4.23.exe.003",
    "size": 60000000,
-   "sha256": "d81cc4869beec661d47702def62bc13f41bcc5c19cc736f16c82717ffdd75337"
+   "sha256": "3bd8695c1d52a4bbbf94210e1222a90a985618455d5c8b3c8301a16e904a0d47"
   },
   {
-   "file": "Gildam_Setup_2.0.0-beta.18.4.22.exe.004",
-   "size": 37465788,
-   "sha256": "58109594a5bed8d4d62d17378b48a85c230a98c61359b997072b1afec75dcb66"
+   "file": "Gildam_Setup_2.0.0-beta.18.4.23.exe.004",
+   "size": 37388909,
+   "sha256": "fa5117c22300ddd8a2f8beccb70e2938a974e3b402f0e522e94327acfea68e94"
   }
  ]
 }
