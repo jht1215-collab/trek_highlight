@@ -1,36 +1,36 @@
 {
-  "version": "2.0.0-beta.18.9.22",
-  "date": "2027-01-01",
-  "file": "Gildam_Setup_2.0.0-beta.18.9.22.exe",
-  "size": 255157030,
-  "sha256": "5cb80b54af609a2baafc0a1ecb4d65b610668ae3280dec2327460fa566bd790b",
-  "summary": "1년 앨범 · 만조 이름표 · 기념 우표 92장",
-  "notes": "1년 앨범 · 만조 이름표 · 기념 우표 92장\n• 플래너 지도에서 만조 이름표가 출발 · 도착 · 쉬는 곳 표시를 피해요\n• 내 기록에서 사진과 걸은 길을 모은 1년 앨범을 펼쳐 보고 PDF로 만들 수 있어요\n• 기념 우표첩을 여덟 판 92장으로 늘렸어요\n• 고침: 화면 준비가 끝난 뒤 홈을 열어 처음에 화면이 멈추는 문제를 고쳤어요\n• 고침: 지도를 줄여도 만조 이름표 때문에 출발 · 도착 · 쉬는 곳 점이 사라지지 않아요",
+  "version": "2.0.0-beta.18.9.23",
+  "date": "2027-01-02",
+  "file": "Gildam_Setup_2.0.0-beta.18.9.23.exe",
+  "size": 255148629,
+  "sha256": "f5f75964bb0ba650b541aad85c247cbf87742daa95c3750580f7352eb071886d",
+  "summary": "빈 화면 막기 · 베타 기간 안내 · 바뀐 약관 안내",
+  "notes": "빈 화면 막기 · 베타 기간 안내 · 바뀐 약관 안내\n• 화면 한 칸에서 문제가 생겨도 나머지 칸은 그대로 보이고, 그 칸만 다시 열 수 있어요\n• 베타 기간이 끝나기 3일 전부터 남은 날을 알려 주고, 끝나면 키를 넣는 곳으로 안내해요. 내 기록과 만들던 작업은 그대로 열려요\n• 로그인해 쓰는 사람에게 약관이 바뀌면 달라진 곳을 보여 주고 다시 물어봐요. 동의하지 않아도 로그인 없이 계속 쓸 수 있어요\n• 고침: 화면을 읽는 중에 다른 메뉴로 옮기면 앞 화면이 덮이던 문제를 고쳤어요\n• 고침: 도장첩이 반쯤 비어 보일 때 저절로 한 번 다시 불러오고, 그래도 안 되면 안내를 보여 줘요\n• 고침: 홈의 올해 나의 길이 새 값을 못 받아도 지난번 숫자를 지우지 않아요",
   "parts": [
     {
-      "file": "Gildam_Setup_2.0.0-beta.18.9.22.exe.001",
+      "file": "Gildam_Setup_2.0.0-beta.18.9.23.exe.001",
       "size": 60000000,
-      "sha256": "2ddccdf71f318340789739a39329f1be9a65ce5d969b17d7b68651683e30e57f"
+      "sha256": "78afd3d86d1f0b2ff3fea48f7841da8528775e502bc80393129db01806a3ea20"
     },
     {
-      "file": "Gildam_Setup_2.0.0-beta.18.9.22.exe.002",
+      "file": "Gildam_Setup_2.0.0-beta.18.9.23.exe.002",
       "size": 60000000,
-      "sha256": "4d391f8dddbd9865403cc3cee34440c995f82a42a7a8764798855dc5f95e2d56"
+      "sha256": "fbcb7d4d52a24b987cab8c545463453c6257513eee66cdc42271d616fe5e07fb"
     },
     {
-      "file": "Gildam_Setup_2.0.0-beta.18.9.22.exe.003",
+      "file": "Gildam_Setup_2.0.0-beta.18.9.23.exe.003",
       "size": 60000000,
-      "sha256": "4f09335cc12b25aa98090174d9fd6978ef2d2a1e990dd68fe756cede7372b429"
+      "sha256": "753c6272fbc4d54bcab4d596e6d6a656bcc16a452740e83c35ffeee9f12faff2"
     },
     {
-      "file": "Gildam_Setup_2.0.0-beta.18.9.22.exe.004",
+      "file": "Gildam_Setup_2.0.0-beta.18.9.23.exe.004",
       "size": 60000000,
-      "sha256": "c55591bc0bb4831013159cdfd1649226b5591cda07f16f9eaa98ede0e0b3afae"
+      "sha256": "554fed5d20a2cf22587714c911bda9794b5b4f48d5b629af87aad5db2ec765a7"
     },
     {
-      "file": "Gildam_Setup_2.0.0-beta.18.9.22.exe.005",
-      "size": 15157030,
-      "sha256": "cf081abf0fd87e4bd5897af347d4bf3cfbaae5dcad615df7a2a5de08d3782f4d"
+      "file": "Gildam_Setup_2.0.0-beta.18.9.23.exe.005",
+      "size": 15148629,
+      "sha256": "fcf73186c35def3487b133e6449906cd43534b22537a15d13a0c935e47a2b785"
     }
   ]
 }
